@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T08:06:25.510209Z",
+  "_captured_run_id": "r_18ec071147c942c38b6ddaca10c228ab",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CU has 20 observations and 2 variables.",
+    "NOTE: There were 20 observations read from the data set WORK.CU.",
+    "NOTE: The data set WORK.FVAL has 1 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

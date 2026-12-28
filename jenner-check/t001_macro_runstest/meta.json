@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_runstest",
+  "source_file": "Week4/macro_runstest.sas",
+  "source_blob_sha": "18502e5cf4dbfe7e9bbb4d3a0ef385341890cb31",
+  "source_commit": "5940be28d60a19933cd207be6149b715a7b78893",
+  "notes": "Runs-test macro %RUNSCUC called on the 10-batch Lecture data; script is the upstream file unmodified."
+}

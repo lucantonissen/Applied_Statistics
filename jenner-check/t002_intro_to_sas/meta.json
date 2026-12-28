@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_intro_to_sas",
+  "source_file": "Week1/IntroToSas.sas",
+  "source_blob_sha": "912a3ea9fd4252f848a34f22a39b6e135bc66c88",
+  "source_commit": "5940be28d60a19933cd207be6149b715a7b78893",
+  "notes": "Intro script; only the /folders/myfolders paths were pointed at the working directory."
+}
