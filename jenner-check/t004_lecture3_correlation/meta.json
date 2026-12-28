@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_lecture3_correlation",
+  "source_file": "Week3/Lecture_3.sas",
+  "source_blob_sha": "071f1f290d116d591d97688ac68666c7fb6329d0",
+  "source_commit": "5940be28d60a19933cd207be6149b715a7b78893",
+  "notes": "Lecture 3 GRADES data and the PROC CORR / FREQ steps (lines 20-56), unmodified."
+}

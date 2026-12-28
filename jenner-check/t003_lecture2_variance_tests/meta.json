@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lecture2_variance_tests",
+  "source_file": "Week2/Lecture week 2.sas",
+  "source_blob_sha": "944127bf020a7a18132f59895fa53b7987ec2c42",
+  "source_commit": "5940be28d60a19933cd207be6149b715a7b78893",
+  "notes": "Lecture 2 CU data step plus the freq/ttest/glm variance-homogeneity steps (lines 23-32, 61-99), unmodified."
+}

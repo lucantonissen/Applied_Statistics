@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T08:06:21.472943Z",
+  "_captured_run_id": "r_d101f30030474cd5889448d846a7ab6a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.COLOR has 6 observations and 4 variables.",
+    "NOTE: There were 6 observations read from the data set WORK.COLOR.",
+    "NOTE: \"./color.csv\" file was successfully created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
